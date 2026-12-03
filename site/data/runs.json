@@ -4,6 +4,33 @@
     {
       "provider": "huggingface",
       "airflow_ref": "main",
+      "airflow_sha": "1312606d8fdf1ce242f31d1e9b265842d3d624b6",
+      "workflow_run_url": "https://github.com/apache-airflow-huggingface/hf-airflow-system-tests/actions/runs/47026476120",
+      "started_at": "2026-12-03T03:17:37Z",
+      "finished_at": "2026-12-03T03:26:54Z",
+      "result": "success",
+      "tests": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0
+      },
+      "dags": [
+        {
+          "dag_id": "huggingface_system_read_only",
+          "result": "success"
+        },
+        {
+          "dag_id": "huggingface_system_write",
+          "result": "success"
+        }
+      ],
+      "duration_seconds": 557,
+      "run_id": "47026476120"
+    },
+    {
+      "provider": "huggingface",
+      "airflow_ref": "main",
       "airflow_sha": "cb5b4eeb185be78aae4e322ae94fbb064d6ed318",
       "workflow_run_url": "https://github.com/apache-airflow-huggingface/hf-airflow-system-tests/actions/runs/46755581107",
       "started_at": "2026-12-01T22:03:25Z",
