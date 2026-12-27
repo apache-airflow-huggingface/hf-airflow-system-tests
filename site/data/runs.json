@@ -4,6 +4,33 @@
     {
       "provider": "huggingface",
       "airflow_ref": "main",
+      "airflow_sha": "b0adbb51c4f2bbd4e96a6bf179cf8fefc9a9e01c",
+      "workflow_run_url": "https://github.com/apache-airflow-huggingface/hf-airflow-system-tests/actions/runs/52097176512",
+      "started_at": "2026-12-27T10:48:28Z",
+      "finished_at": "2026-12-27T10:53:08Z",
+      "result": "success",
+      "tests": {
+        "total": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0
+      },
+      "dags": [
+        {
+          "dag_id": "huggingface_system_read_only",
+          "result": "success"
+        },
+        {
+          "dag_id": "huggingface_system_write",
+          "result": "success"
+        }
+      ],
+      "duration_seconds": 280,
+      "run_id": "52097176512"
+    },
+    {
+      "provider": "huggingface",
+      "airflow_ref": "main",
       "airflow_sha": "efc5542fb6f026f4d302945b074145fdf7bd4e6f",
       "workflow_run_url": "https://github.com/apache-airflow-huggingface/hf-airflow-system-tests/actions/runs/51936274503",
       "started_at": "2026-12-26T10:43:05Z",
@@ -756,33 +783,6 @@
       ],
       "duration_seconds": 259,
       "run_id": "46264032282"
-    },
-    {
-      "provider": "huggingface",
-      "airflow_ref": "main",
-      "airflow_sha": "d900cf21c2ca8bbba5da9b061d3fb12475d6f115",
-      "workflow_run_url": "https://github.com/apache-airflow-huggingface/hf-airflow-system-tests/actions/runs/46145262447",
-      "started_at": "2026-11-28T12:33:49Z",
-      "finished_at": "2026-11-28T12:36:59Z",
-      "result": "success",
-      "tests": {
-        "total": 2,
-        "passed": 2,
-        "failed": 0,
-        "skipped": 0
-      },
-      "dags": [
-        {
-          "dag_id": "huggingface_system_read_only",
-          "result": "success"
-        },
-        {
-          "dag_id": "huggingface_system_write",
-          "result": "success"
-        }
-      ],
-      "duration_seconds": 190,
-      "run_id": "46145262447"
     }
   ]
 }
